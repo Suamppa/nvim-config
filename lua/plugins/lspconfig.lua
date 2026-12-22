@@ -156,6 +156,12 @@ local servers = {
   -- HTML request forwarded by Roslyn (completion, hover, signature help, ...)
   -- blocks for 5 seconds waiting for the HTML client to attach.
   html = {},
+
+  powershell_es = {
+    settings = {
+      bundle_path = vim.fn.stdpath 'data' .. '/mason/packages/powershell-editor-services/PowerShellEditorServices'
+    },
+  },
 }
 
 vim.pack.add {
